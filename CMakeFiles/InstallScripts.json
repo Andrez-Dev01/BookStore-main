@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/andrez-de-la-torre/BookStore-main/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

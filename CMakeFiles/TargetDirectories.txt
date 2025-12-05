@@ -1,0 +1,3 @@
+/home/andrez-de-la-torre/BookStore-main/CMakeFiles/BookStore.dir
+/home/andrez-de-la-torre/BookStore-main/CMakeFiles/edit_cache.dir
+/home/andrez-de-la-torre/BookStore-main/CMakeFiles/rebuild_cache.dir
